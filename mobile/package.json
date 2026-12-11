@@ -35,7 +35,7 @@
     "axios-retry": "^4.5.0",
     "babel-plugin-module-resolver": "^5.0.2",
     "date-fns": "^3.6.0",
-    "expo": "~51.0.31",
+    "expo": "~58.1.2",
     "expo-asset": "~10.0.10",
     "expo-constants": "~16.0.2",
     "expo-device": "~6.0.2",
